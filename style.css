@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    width: 1168px;
+    margin: auto auto auto 0px;
+    padding-bottom: 80px;
+}
+
+.start {
+    display: inline-block;
+    text-align: left;
+    background-color: #B0C4DE;
+    padding-right: 40px;
+    padding-top: 40px;
+}
+
+.image {
+    text-align: left;
+    size: auto;
+    width: auto;
+    display: inline;
+    margin-left: 24px;
+    border-radius: 20px;
+}
+
+.zagl {
+    font-size: 120px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 24px;
+}
+
+h2 {
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 2px;
+    margin-left: 24px;
+}
+
+.beggin {
+    font-size: 40px;
+    font-weight: 500;
+    padding-left: 24px;
+}
+
+.history {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 24px;
+    padding-top: 80px;
+}
+
+p {
+    font-size: 40px;
+    font-weight: 450;
+    padding-left: 24px;
+    text-indent: 1.5em;
+}
+
+.author {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.imageee {
+    text-align: left;
+    size: auto;
+    width: 100%;
+    display: inline;
+    margin-left: 24px;
+    border-radius: 20px;
+    box-shadow: 10px 10xp 10px 10px;
+}
+
+.ending {
+    display: inline-block;
+    text-align: left;
+    background-color: #B0C4DE;
+    padding-right: 40px;
+    padding-top: 40px;
+    size: auto;
+    width: auto;
+}
+
+.imagine {
+    text-align: left;
+    size: 100%;
+    width: 100%;
+    display: inline;
+    margin-left: 24px;
+    border-radius: 20px;
+}
+
+.end {
+    font-size: 120px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 24px;
+    text-align: center;
+}
+
+.s {
+    font-size: 40px;
+    font-weight: 600;
+    padding-left: 24px;
+    text-indent: 1.5em;
+}
